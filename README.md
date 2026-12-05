@@ -235,7 +235,7 @@ I performed a fairness analysis to determine whether my final model performs dif
 
 **Observed Statistic:** 0.00180
 
-**P-value:** 0.912
+**P-value:** 0.924
 
 I performed a permutation test with 1,000 permutations by randomly shuffling the side labels and recalculating the difference in accuracy between the two groups.
 
